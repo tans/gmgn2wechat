@@ -1,0 +1,15 @@
+[Unit]
+Description=gmgn2wechat BSC completed trenches watcher
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/data/gmgn2wechat
+EnvironmentFile=/data/gmgn2wechat/.env
+ExecStart=/root/.bun/bin/bun run start
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

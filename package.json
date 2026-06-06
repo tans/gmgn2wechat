@@ -1,0 +1,13 @@
+{
+  "name": "gmgn2wechat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "once": "bun run src/index.ts --once",
+    "init-db": "bun run src/db.ts",
+    "check": "bun --check src/*.ts"
+  },
+  "dependencies": {}
+}
